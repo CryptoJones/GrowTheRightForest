@@ -13,3 +13,10 @@ __pycache__/
 
 # Local agent runtime state
 .claude/
+
+# Video build artifacts (derived / large / sensitive voice data)
+video/audio/
+video/work/
+video/out/
+# voice reference sample is never committed to this public repo
+*aaron_ref*

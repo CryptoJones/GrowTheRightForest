@@ -1,0 +1,1 @@
+The gate catches it; the fix prevents it. Stop asking the model "who's talking?" at generation time. Put the speaker tag on the line, resolved once, verbatim from the novel, never from the model's memory, and never from a screenplay, because every adaptation reassigns lines: that's the wrong oracle. An ambiguous line blocks the render instead of guessing.
