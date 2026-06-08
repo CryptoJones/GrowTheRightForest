@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Aaron K. Clark
+#
+# Docs CI for the Codeberg/Forgejo mirror — same checks as .github/workflows/ci.yml.
+# The container runner provides bash + coreutils; enable Actions in the repo
+# settings for it to fire. (Codeberg mirror deferred — added when the per-account
+# repo cap clears; Codeberg is the authoritative remote per project convention.)
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  links:
+    name: Markdown link check
+    runs-on: docker
+    container:
+      image: debian:stable-slim
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Markdown links
+        run: bash ci/check-links.sh

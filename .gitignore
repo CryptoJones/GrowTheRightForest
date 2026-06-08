@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Editors
+*.swp
+.vscode/
+.idea/
+
+# Local agent runtime state
+.claude/

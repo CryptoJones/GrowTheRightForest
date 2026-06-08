@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Aaron K. Clark
+#
+# Docs CI: validate Markdown relative links and guard against empty files.
+# GitHub-Actions syntax, so the identical job runs on the Codeberg/Forgejo
+# mirror (.forgejo/workflows/ci.yml) once that remote is online.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  links:
+    name: Markdown link check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Markdown links
+        run: bash ci/check-links.sh
