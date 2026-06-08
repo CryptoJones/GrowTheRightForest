@@ -76,6 +76,10 @@ emails, an auto-refactored codebase, or a synthetic training set. Same shape, sa
 - [`build_slides.py`](build_slides.py) → [`slides.pptx`](slides.pptx) / [`slides.pdf`](slides.pdf)
   — the rendered 15-slide deck (python-pptx, shared CryptoJones talk theme: dark/terminal
   palette, an about-me slide, speaker notes). Rebuild: `python build_slides.py`.
+- [`talks/grow_the_right_forest_5min.md`](talks/grow_the_right_forest_5min.md) +
+  [`build_slides_5min.py`](build_slides_5min.py) → [`slides_5min.pptx`](slides_5min.pptx) /
+  [`slides_5min.pdf`](slides_5min.pdf) — the tight 5-minute cut (7 slides, same theme).
+  Rebuild: `python build_slides_5min.py`.
 - [`talks/dont_burn_the_whole_video.md`](talks/dont_burn_the_whole_video.md) — the original
   systems-framed cut of the same talk, kept for reference.
 - [`case-study/neuromancer-tagging-convention.md`](case-study/neuromancer-tagging-convention.md)
