@@ -73,6 +73,9 @@ emails, an auto-refactored codebase, or a synthetic training set. Same shape, sa
   the human reasons you step out of the loop, and how to recover when trees grow wrong.
 - [`talks/grow_the_right_forest_outline.md`](talks/grow_the_right_forest_outline.md) — the
   beat-by-beat outline the deck was built from (handy for re-cutting or a tighter 5-min version).
+- [`build_slides.py`](build_slides.py) → [`slides.pptx`](slides.pptx) / [`slides.pdf`](slides.pdf)
+  — the rendered 15-slide deck (python-pptx, shared CryptoJones talk theme: dark/terminal
+  palette, an about-me slide, speaker notes). Rebuild: `python build_slides.py`.
 - [`talks/dont_burn_the_whole_video.md`](talks/dont_burn_the_whole_video.md) — the original
   systems-framed cut of the same talk, kept for reference.
 - [`case-study/neuromancer-tagging-convention.md`](case-study/neuromancer-tagging-convention.md)
